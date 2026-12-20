@@ -79,4 +79,5 @@ Assert (-not (Get-Autostart)) 'it no longer starts with Windows'
 $left = @(Get-ChildItem $app -File -Recurse | ForEach-Object FullName)
 Assert ($left.Count -eq 1 -and $left[0] -eq $own) "only the skin of the user is left$(if ($left.Count -ne 1) { ': ' + ($left -join ', ') })"
 Assert (Test-Path (Join-Path $settings 'relaunchy.ini')) 'the settings are kept'
-Assert (-not (Select-String -Path (Join-Path $settings 'relaunchy.log') -Pattern 'error' -Quiet -ErrorAction SilentlyContinue)) 'no errors were logged'
+$errors = Join-Path $settings 'relaunchy.log' # Only there when something was logged.
+Assert (-not ((Test-Path $errors) -and (Select-String -LiteralPath $errors -Pattern 'error' -Quiet))) 'no errors were logged'
