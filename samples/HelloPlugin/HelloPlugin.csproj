@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>HelloPlugin</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Relaunchy brings the SDK, so it must not be copied along with the plugin. -->
+    <ProjectReference Include="..\..\src\Relaunchy.Sdk\Relaunchy.Sdk.csproj" Private="false" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>

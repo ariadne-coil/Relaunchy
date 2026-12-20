@@ -1,0 +1,62 @@
+/* Quicksilver for Relaunchy. Drawn by tools/SkinGen. */
+
+#input {
+    font: 14px "Segoe UI", Verdana, Arial;
+    border: 1px solid #597A7A7A;
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 0px 3px;
+    selection-background-color: #3875D7;
+    selection-color: #FFFFFF;
+    qproperty-alignment: "AlignLeft | AlignVCenter";
+    qproperty-geometry: rect(19 61 421 25);
+}
+
+#output {
+    font: 13px "Segoe UI", Verdana, Arial;
+    color: #000000;
+    qproperty-alignment: "AlignLeft | AlignVCenter";
+    qproperty-geometry: rect(56 11 342 32);
+}
+
+#outputIcon {
+    qproperty-geometry: rect(18 11 32 32);
+}
+
+#alternatives {
+    font: 13px "Segoe UI", Verdana, Arial;
+    border: 1px solid #B4B4B4;
+    background-color: #FFFFFF;
+    color: #000000;
+    selection-background-color: #3875D7;
+    selection-color: #FFFFFF;
+    qproperty-geometry: rect(19 86 421 100);
+}
+
+#alternatives::item {
+    padding: 2px;
+}
+
+#alternativesPath {
+    font: 11px "Segoe UI", Verdana, Arial;
+    color: #6E6E6E;
+}
+
+#alternativesPath:selected {
+    color: #DCE8FB;
+}
+
+#opsButton {
+    background-image: url(options.png);
+    background-repeat: no-repeat;
+    qproperty-geometry: rect(426 20 14 14);
+}
+
+#opsButton:hover {
+    background-image: url(options_hover.png);
+}
+
+#workingAnimation {
+    color: #6A6A6A;
+    qproperty-geometry: rect(406 20 14 14);
+}

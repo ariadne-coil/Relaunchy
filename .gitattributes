@@ -1,0 +1,4 @@
+# The same line endings everywhere, so that every machine builds the same files.
+* text=auto eol=lf
+*.png binary
+*.ico binary

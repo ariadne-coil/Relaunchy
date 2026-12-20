@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Relaunchy</RootNamespace>
+    <AssemblyName>Relaunchy</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Resources\relaunchy.ico</ApplicationIcon>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <StartupObject>Relaunchy.Program</StartupObject>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+    <!-- Measuring code in order to optimise it later costs more than it gains in a program that mostly waits. -->
+    <TieredPGO>false</TieredPGO>
+    <!-- A minor runtime update must never stop the launcher from starting. -->
+    <RollForward>Major</RollForward>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Lets skins choose the colour of selected text. -->
+    <RuntimeHostConfigurationOption Include="Switch.System.Windows.Controls.Text.UseAdornerForTextboxSelectionRendering" Value="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Relaunchy.Sdk\Relaunchy.Sdk.csproj" />
+    <InternalsVisibleTo Include="Relaunchy.Tests" />
+    <Resource Include="Resources\relaunchy.ico" />
+    <Content Include="skins\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
