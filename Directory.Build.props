@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Product>Relaunchy</Product>
     <Copyright>Relaunchy contributors. GPL-2.0-or-later.</Copyright>
     <NeutralLanguage>en</NeutralLanguage>

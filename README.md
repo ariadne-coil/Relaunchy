@@ -34,7 +34,7 @@ If Launchy has been used on this PC, the first start takes over its settings: fo
 | F5, Shift + F5 | Scan for programs again, reload the skin |
 | Esc | Close the list, then the window |
 
-All of these hotkeys can be changed in the options, and Relaunchy can have two of them. Games that use Caps Lock themselves get it back with "Leave the hotkeys alone while a game or video fills the screen".
+All of these hotkeys can be changed in the options, and Relaunchy can have two of them. Games that use Caps Lock themselves get it back with "Leave the hotkeys alone while a game or video fills the screen". The key then does only what the game does with it, and capitals stay off.
 
 ### Microsoft Store apps
 
